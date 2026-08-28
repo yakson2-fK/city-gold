@@ -44,7 +44,6 @@ export const useAuthStore = create((set) => ({
       try {
         const docRef = doc(db, "users", firebaseUser.uid);
         const userDoc = await getDoc(docRef);
-        console.log("hiii", userDoc);
 
         const userData = userDoc.exists()
           ? { id: firebaseUser.id, uid: firebaseUser.uid, ...userDoc.data() }

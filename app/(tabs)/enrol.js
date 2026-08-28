@@ -142,7 +142,7 @@ export default function Enrolment() {
       setIsLoading(false);
     } catch (error) {
       Alert.alert("ERRROR", "STUDENT ENROLMENT FAILED");
-      console.log("vmfvmm", error);
+      
     }
   };
 
@@ -224,9 +224,7 @@ export default function Enrolment() {
                     placeholder: { color: "#888" },
                     iconContainer: { top: 14, right: 12 },
                   }}
-                  // Icon={() => (
-                  //   <Ionicons name="chevron-down" size={20} color="#666" />
-                  // )}
+                
                 />
                 <View>
                   {course ? (
@@ -250,9 +248,7 @@ export default function Enrolment() {
                     placeholder: { color: "#888" },
                     iconContainer: { top: 14, right: 12 },
                   }}
-                  // Icon={() => (
-                  //   <Ionicons name="chevron-down" size={20} color="#666" />
-                  // )}
+                 
                 />
                 <View
                   style={{
